@@ -1,0 +1,6 @@
+usethis::use_git_config(
+  user.name  = "Nadine Haddadin",           # Your actual name
+  user.email = "ssh23huu@uea.ac.uk" # Email you used for GitHub
+)
+usethis::create_github_token()
+
